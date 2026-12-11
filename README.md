@@ -1,10 +1,31 @@
-- 👋 Hi, I’m G'iyosiddin Xafizov
-- 👀 I’m interested in hacking and playing chess
-- 🌱 I’m currently learning cybersecurity basic course
-- 💞️ I’m looking to collaborate on Cyber security and i want to help communities which is in need
-- 📫 How to reach me xafizovgiyosiddin17@gmail.com
+# Hi, I'm G'iyosiddin Xafizov 👋
 
-<!---
-xafizovdev/xafizovdev is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Student developer · Cybersecurity learner · Chess player**
+
+I'm from Namangan, Uzbekistan. I'm building my software and cybersecurity fundamentals through hands-on projects, while working toward becoming a security-focused developer.
+
+## 🔭 Current focus
+
+- Cybersecurity fundamentals and secure coding
+- Python and JavaScript / TypeScript
+- Building practical web projects
+- Playing and studying chess
+
+## 🧰 Technologies
+
+`Python` `TypeScript` `JavaScript` `HTML` `CSS` `Git` `GitHub`
+
+## 🚀 Featured projects
+
+- [Cybersecurity Course](https://github.com/xafizovdev/Cybersecurity-Course) — Cybersecurity lessons and practical exercises
+- [Python Basics](https://github.com/xafizovdev/Python-basics) — Python lessons and practice programs
+- [IELTS Writing](https://github.com/xafizovdev/IELTS-Writing) — Writing practice platform
+- [SilentScript](https://github.com/xafizovdev/silentscript) — TypeScript project
+
+## 📫 Contact
+
+- Email: [xafizovgiyosiddin17@gmail.com](mailto:xafizovgiyosiddin17@gmail.com)
+
+---
+
+<sub>Always learning, practicing, and improving.</sub>

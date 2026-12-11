@@ -1,12 +1,13 @@
 # Hi, I'm G'iyosiddin Xafizov 👋
 
-**Student developer · Cybersecurity learner · Chess player**
+**Student developer · Machine learning & data science learner · Chess player**
 
-I'm from Namangan, Uzbekistan. I'm building my software and cybersecurity fundamentals through hands-on projects, while working toward becoming a security-focused developer.
+I'm from Namangan, Uzbekistan. I'm building my software development and data science skills through hands-on projects and continuous practice.
 
 ## 🔭 Current focus
 
-- Cybersecurity fundamentals and secure coding
+- Machine learning and data science
+- Python data analysis and visualization
 - Python and JavaScript / TypeScript
 - Building practical web projects
 - Playing and studying chess

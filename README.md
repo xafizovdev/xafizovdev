@@ -16,7 +16,7 @@ I'm from Namangan, Uzbekistan. I'm building my software development and data sci
 
 `Python` `TypeScript` `JavaScript` `HTML` `CSS` `Git` `GitHub`
 
-📫 Contact
+Contact
 
 - Email: [xafizovgiyosiddin17@gmail.com](mailto:xafizovgiyosiddin17@gmail.com)
 - Telegram: [@thegiyosiddin]
